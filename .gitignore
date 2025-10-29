@@ -1,0 +1,21 @@
+# === Entorno virtual ===
+venv/
+
+# === Archivos de caché y compilación de Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# === Archivos del sistema (Windows) ===
+Thumbs.db
+desktop.ini
+
+# === Archivos de logs o respaldo ===
+*.log
+*.bak
+
+
+# === Otros posibles archivos temporales ===
+*.tmp
+*.swp

@@ -1,0 +1,6 @@
+departamento,rol,nombre,imagen,zonas_autorizadas
+Administración,Administrador,Maria Lopez,data/empleados/lopez.jpg,Oficina Administrativa
+Producción,Operario,Juan Perez,data/empleados/perez.jpg,Área de Producción
+Seguridad,Seguridad,Guillermo Castillo,data/empleados/castillo.jpg,Puesto de Seguridad
+
+Produccion,Operario,Matias Colque,data/empleados/colque.jpg,Area de Produccion
